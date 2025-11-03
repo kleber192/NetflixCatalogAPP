@@ -1,0 +1,6 @@
+@NetflixCatalogAPI_HostAddress = http://localhost:5072
+
+GET {{NetflixCatalogAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
